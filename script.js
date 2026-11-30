@@ -69,39 +69,50 @@
 // }
 // console.log(document)
 
-let a = document.querySelector("#btn2")
-a.addEventListener("click", funct)
-function funct() {
-    let a = Math.floor(Math.random() * 256);
-    let b = Math.floor(Math.random() * 256);
-    let c = Math.floor(Math.random() * 256);
-    document.body.style.backgroundColor = `rgb(${a}, ${b}, ${c})`
-}
+// let a = document.querySelector("#btn2")
+// a.addEventListener("click", funct)
+// function funct() {
+//     let a = Math.floor(Math.random() * 256);
+//     let b = Math.floor(Math.random() * 256);
+//     let c = Math.floor(Math.random() * 256);
+//     document.body.style.backgroundColor = `rgb(${a}, ${b}, ${c})`
+// }
 
-let inp = document.getElementById("inp")
-inp.addEventListener("keydown", key)
-function key(e) {
-    if (e.key == "f") {
-        console.log("in function")
-        let a = Math.floor(Math.random() * 256);
-        let b = Math.floor(Math.random() * 256);
-        let c = Math.floor(Math.random() * 256);
-        document.body.style.backgroundColor = `rgb(${a},${b},${c})`
-    }
-}
+// let inp = document.getElementById("inp")
+// inp.addEventListener("keydown", key)
+// function key(e) {
+//     if (e.key == "f") {
+//         console.log("in function")
+//         let a = Math.floor(Math.random() * 256);
+//         let b = Math.floor(Math.random() * 256);
+//         let c = Math.floor(Math.random() * 256);
+//         document.body.style.backgroundColor = `rgb(${a},${b},${c})`
+//     }
+// }
 
-let form = document.getElementById("form");
-let nam = document.getElementById("name")
-let age = document.getElementById("age")
-console.log(form)
-form.addEventListener("submit", submitted)
-let c = document.getElementById("cont");
-function submitted(e) {
-    e.preventDefault();
-    let a = nam.value
-    let b = age.value
-    console.log(a)
-    console.log(b);
-    c.innerHTML = `<p> name is ${a} </p> 
-    <p> age is ${b} </p>`
-}
+// let form = document.getElementById("form");
+// let nam = document.getElementById("name")
+// let age = document.getElementById("age")
+// console.log(form)
+// form.addEventListener("submit", submitted)
+// let c = document.getElementById("cont");
+// function submitted(e) {
+//     e.preventDefault();
+//     let a = nam.value
+//     let b = age.value
+//     console.log(a)
+//     console.log(b);
+//     c.innerHTML = `<p> name is ${a} </p> 
+//     <p> age is ${b} </p>`
+// }
+
+let a = document.createElement("h1")
+a.textContent = "welcome to dom class"
+console.log(a)
+let c = document.createElement("p");
+console.log(c)
+c.textContent = "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quos optio ab blanditiis inventore reprehenderit officia enim dolorum quidem, molestias minus quo laborum ullam!"
+let b = document.getElementsByClassName("cont");
+console.log(b[0])
+b[0].appendChild(a, c)
+
